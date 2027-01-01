@@ -4,7 +4,7 @@
 
 Сходження Вавилонською вежею, де п’ять народів давно забули спільну мову. Розшифровуйте гліфи з контексту, робіть нотатки в Щоденнику й допоможіть мешканцям Вежі знову порозумітися.
 
-## [Завантажити 1.0](https://github.com/enot-tereveni/chants-of-sennaar-ua/releases/latest/download/UA_chants_of_sennaar.zip) (968 КБ)
+## [Завантажити 1.1](https://github.com/enot-tereveni/chants-of-sennaar-ua/releases/latest/download/UA_chants_of_sennaar.zip) (968 КБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/chants-of-sennaar.html).
 
